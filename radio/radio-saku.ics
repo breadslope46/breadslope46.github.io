@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3759592be688f4c2@breadslope46.github.io
-DTSTAMP:20260922T051929Z
+DTSTAMP:20261220T150410Z
 DTSTART;TZID=Asia/Tokyo:20260524T190000
 DTEND;TZID=Asia/Tokyo:20260524T193000
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -30,7 +30,7 @@ URL:https://www.joqr.co.jp/qr/program/sakura/
 END:VEVENT
 BEGIN:VEVENT
 UID:392a5a81b5358d00@breadslope46.github.io
-DTSTAMP:20260922T051929Z
+DTSTAMP:20261220T150410Z
 DTSTART;TZID=Asia/Tokyo:20260524T230000
 DTEND;TZID=Asia/Tokyo:20260524T233000
 RRULE:FREQ=WEEKLY;BYDAY=SU
@@ -41,5 +41,20 @@ DESCRIPTION:Kochira Yurakuchō Hoshizora Hōsōkyoku\nHosts: Kojima Nagisa\
 LOCATION:Nippon Hōsō 1242 kHz
 CATEGORIES:Sakurazaka46
 URL:https://www.allnightnippon.com/sakura/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0fb1a056e0f22cd@breadslope46.github.io
+DTSTAMP:20261220T150410Z
+DTSTART;TZID=Asia/Tokyo:20260530T220000
+DTEND;TZID=Asia/Tokyo:20260530T233000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:TALK ABOUT（櫻坂TALK ABOUT）
+DESCRIPTION:TALK ABOUT (Sakurazaka corner from approx. 22:30)\nHosts: Ozono
+  Rei · Tamura Hono · Odakura Reina (from Jan 2027)\nTBS Radio (JOKR) 954
+  kHz\nOfficial: https://www.tbsradio.jp/talk/\nradiko: https://radiko.jp/i
+ ndex/TBS/
+LOCATION:TBS Radio 954 kHz
+CATEGORIES:Sakurazaka46
+URL:https://www.tbsradio.jp/talk/
 END:VEVENT
 END:VCALENDAR
